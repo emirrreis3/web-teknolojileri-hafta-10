@@ -1,4 +1,5 @@
 import { Router } from "express";
+import authenticate from "../middleware/auth.js";
 import {
   createEvent,
   deleteEvent,
@@ -13,9 +14,9 @@ const router = Router();
 router.get("/", getEvents);
 router.get("/upcoming", getUpcomingEvents); // /:id'den ÖNCE gelmeli
 router.get("/:id", getEventById);
-router.post("/", createEvent);
-router.patch("/:id", updateEvent);
-router.put("/:id", updateEvent);
-router.delete("/:id", deleteEvent);
+router.post("/", authenticate, createEvent);
+router.patch("/:id", authenticate, updateEvent);
+router.put("/:id", authenticate, updateEvent);
+router.delete("/:id", authenticate, deleteEvent);
 
 export default router;
