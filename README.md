@@ -1,8 +1,8 @@
 # Web Teknolojileri — Kampüs Etkinlik Rehberi (Sprint 10)
 **Tam CRUD (PATCH, DELETE), Tarih Formatı (GG-AA-YYYY), Arama & Yaklaşan Etkinlikler**
 
-* **Canlı Dağıtım (Vercel):** [https://web-teknolojileri-hafta-9.vercel.app/](https://web-teknolojileri-hafta-10.vercel.app/)
-* **GitHub Reposu:** [https://github.com/emirrreis3/web-teknolojileri-hafta-9](https://github.com/emirrreis3/web-teknolojileri-hafta-10)
+* **Canlı Dağıtım (Vercel):** [https://web-teknolojileri-hafta-10.vercel.app/](https://web-teknolojileri-hafta-10.vercel.app/)
+* **GitHub Reposu:** [https://github.com/emirrreis3/web-teknolojileri-hafta-10](https://github.com/emirrreis3/web-teknolojileri-hafta-10)
 
 ---
 
