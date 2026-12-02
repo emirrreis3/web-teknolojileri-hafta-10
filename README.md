@@ -16,7 +16,7 @@
 
 ---
 
-## Sprint 9 Yenilikleri ve Kazanımları
+## Sprint 10 Yenilikleri ve Kazanımları
 
 1. **Tam REST CRUD Döngüsü:**
    - `PATCH /events/:id`: Kısmi güncelleme (partial update). Sadece iletilen alanları günceller (`returnDocument: "after"` ve `runValidators: true`). Boş gövde (`{}`) ve korunan alanlar (`_id`, `createdAt`, `updatedAt`, `__v`) için `400 Bad Request`, bulunamayan ID için `404 Not Found` döner.
